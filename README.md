@@ -9,7 +9,7 @@ Statistician and Data Scientist. I build models for Time Series Causal Inference
 ## Projects
 
 ### [Chokepoint disruption monitor](https://github.com/DamianoBLD/chokepoint-monitor)
-`Python` `PySpark` `Databricks` `MLflow`
+`Python` `MLflow`
 
 How much volume is each maritime chokepoint losing, since when, and how much of it reappears on alternative routes? A daily pipeline on IMF PortWatch data answers in tonnes, with a seasonal baseline, prediction bands calibrated by backtest and Monte Carlo intervals for rerouting.
 
