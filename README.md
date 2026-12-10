@@ -1,12 +1,10 @@
 # Damiano Baldaccini
 
-Statistician and data scientist. I build models that forecast time series, flag what is out of the ordinary and measure the effect of events and policies, mostly on energy data.
+Statistician and Data Scientist. I build models for Time Series Causal Inference
 
 - PhD candidate in Statistics at the University of Milano-Bicocca and the University of Florence
 - Visiting PhD researcher at the University of Southern Denmark, Econometrics and Data Science group (2026)
-- Data scientist at IRPET, Florence (2023–2026, after an internship in 2022): estimated the exposure of 50M Italian consumers to energy price shocks for a PNRR policy report, and built Python and SQL pipelines on 40M tax records
-
-**Open to data scientist and quantitative analyst roles in energy, in Milan and Northern Italy.**
+- Data scientist with 3 years of experience
 
 ## Projects
 
@@ -33,14 +31,9 @@ Replication package of a PhD paper on separating the effect of announcing a poli
 
 - Anomaly detection in time series, with an R and Python package in development
 - Separate estimation of the effects of several interventions close in time
-- Impact of specific events on the energy mix, measured against expected scenarios
 
 ## Toolbox
 
-- **Languages:** Python, R, SQL, C++
-- **Time series:** state-space models and Kalman filter, (S)ARIMA, VAR, GARCH, backtesting
-- **Machine learning:** scikit-learn, XGBoost, LightGBM, PyTorch, local LLMs with Ollama, structured output with Pydantic
-- **Data and engineering:** pandas, PySpark, Databricks, MLflow, PostgreSQL, Docker, GitHub Actions, AWS
 
 ## Contact
 
