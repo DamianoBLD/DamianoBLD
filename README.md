@@ -1,5 +1,6 @@
 # Damiano Baldaccini
 **Data Scientist & Machine Learning Engineer**
+
 I turn messy data into forecasts, alerts and tools people can act on,
 from raw data to a tested, monitored pipeline.
 
