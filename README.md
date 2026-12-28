@@ -1,40 +1,39 @@
 # Damiano Baldaccini
+**Data Scientist | Forecasting, ML & MLOps for energy and supply chain**
 
-Statistician and Data Scientist. I build models for Time Series Causal Inference
-
-- PhD candidate in Statistics at the University of Milano-Bicocca and the University of Florence
-- Visiting PhD researcher at the University of Southern Denmark, Econometrics and Data Science group (2026)
-- Data scientist with 3 years of experience
-
-## Projects
-
-### [Chokepoint disruption monitor](https://github.com/DamianoBLD/chokepoint-monitor)
-`Python` `MLflow`
-
-How much volume is each maritime chokepoint losing, since when, and how much of it reappears on alternative routes? A daily pipeline on IMF PortWatch data answers in tonnes, with a seasonal baseline, prediction bands calibrated by backtest and Monte Carlo intervals for rerouting.
-
-On eight years of synthetic data with known disruptions, it recovers a 95% Hormuz closure (estimate 5% of normal volume, truth 5%) and the Red Sea rerouted share (79%, truth 81%), with no alarms outside known episodes.
-
-### [Energy News Intelligence](https://github.com/DamianoBLD/Energy-News-Intelligence)
-`Python` `Ollama` `PostgreSQL` `Streamlit` `Pydantic`
-
-Energy market news annotated by a small language model running on a laptop CPU. The model explains what the news does to supply or demand, and the code derives the price direction from that. A chat answers questions about the news with numbers computed by code, and checks every number before showing the answer.
-
-On 25 test questions written in advance, it reads the period and the commodities right in about nine cases out of ten. 61 tests run in CI.
-
-### [Announcement vs. implementation effects](https://github.com/DamianoBLD/Disentangling-Anticipatory-Effects-and-Intervention-Impacts-in-Policy-Evaluation-Studies)
-`R` `Causal ARIMA`
-
-Replication package of a PhD paper on separating the effect of announcing a policy from the effect of implementing it. Applied to Italy's 2019 Ecobonus/Ecomalus car feebate, it estimates average CO2 emissions of new cars above the no-policy counterfactual in every month between the announcement and the start of the malus, in all three macro-areas.
-
-## Research
-
-- Anomaly detection in time series, with an R and Python package in development
-- Separate estimation of the effects of several interventions close in time
-
-## Toolbox
-
-
-## Contact
+I build forecasting models and the pipelines around them: tested, monitored,
+and honest about their errors.
 
 [LinkedIn](https://www.linkedin.com/in/damiano-baldaccini) · baldaccini2damiano@gmail.com
+
+---
+
+## 🚢 [Chokepoint Monitor](https://github.com/DamianoBLD/chokepoint-monitor)
+**Is a shipping route disrupted, and where is the cargo going?**
+
+![Chokepoint Monitor dashboard](https://raw.githubusercontent.com/DamianoBLD/chokepoint-monitor/main/docs/images/dashboard.png)
+
+- Tracks 28 maritime chokepoints on IMF PortWatch data and raises alerts
+- Catches 94% of simulated 50% drops, in a median of 6 days
+- Models are versioned, compared by a fixed rule and retrained on drift
+
+`Python` `LightGBM` `MLflow` `DuckDB` `Docker` `GitHub Actions`
+
+## 🔋 [When Should a Battery Charge?](https://github.com/DamianoBLD/battery-day-ahead)
+**What is a better electricity price forecast worth, in euros?**
+
+- Forecasts tomorrow's 24 prices in 7 Italian zones and turns them into a battery schedule
+- Uses only what is known before the auction, and checks it at every build
+- On synthetic data, adds €600 to €3,400 per MW a year over a strong free benchmark
+- Runs end to end with one command, no keys or downloads
+
+`Python` `LightGBM` `scikit-learn` `Conformal prediction` `Streamlit`
+
+## 📰 [Energy News Intelligence](https://github.com/DamianoBLD/Energy-News-Intelligence)
+**What is today's news saying about oil, gas and power?**
+
+- A local LLM turns articles into structured data, with no API costs
+- Code checks every number before the chat shows an answer
+- 71 automated tests
+
+`Python` `Ollama` `Pydantic` `PostgreSQL` `Streamlit`
