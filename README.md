@@ -1,8 +1,12 @@
 # Damiano Baldaccini
-**Data Scientist | LLM, Forecasting & MLOps for energy and supply chain**
+**Data Scientist & Machine Learning Engineer**
+I turn messy data into forecasts, alerts and tools people can act on,
+from raw data to a tested, monitored pipeline.
 
-I build ML models and the pipelines around them: tested, monitored,
-and honest about their errors.
+I'm passionate about energy and supply chains: how power gets its price,
+how goods move, and what happens when something breaks. I like working with
+alternative data, such as ship transits and news, and trying out new
+technologies, like language models that run on a laptop.
 
 [LinkedIn](https://www.linkedin.com/in/damiano-baldaccini) · baldaccini2damiano@gmail.com
 
